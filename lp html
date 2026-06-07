@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>document.documentElement.className += " js";</script>
+<title>GoHighLevel Setup &amp; Automation Services | Max Convert Media</title>
+<meta name="description" content="Done-for-you GoHighLevel builds — funnels, AI agents, lead nurturing, and automation that turn your ad leads into booked calls." />
+<meta property="og:title" content="GoHighLevel Setup &amp; Automation Services | Max Convert Media" />
+<meta property="og:description" content="We build the GoHighLevel engine that captures every lead, follows up in seconds, books the call, and keeps nothing waiting." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Max Convert Media — home">
+      <span class="brand__mark">M</span>
+      <span class="brand__name">MaxConvert<b>.</b></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <div class="nav__links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#results">Results</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a class="btn btn--primary" href="#book">Book a Call</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__bg">
+    <div class="hero__grid"></div>
+    <div class="hero__glow"></div>
+  </div>
+  <div class="wrap">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <span class="eyebrow reveal">GoHighLevel, done right</span>
+        <h1 class="h1 hero__h1 reveal" data-d="1">Your ads bring the leads.<br />We build the system that
+          <span class="u">closes them<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 17 C 70 7, 150 7, 222 12 C 258 15, 286 13, 297 9" fill="none" stroke="#c6ff00" stroke-width="4" stroke-linecap="round"/></svg></span>.
+        </h1>
+        <p class="hero__sub reveal" data-d="2">Most businesses lose half their leads to slow follow-up, dead funnels, and a CRM nobody set up properly. We build the GoHighLevel engine that captures every lead, follows up in seconds, books the call, and keeps nothing waiting.</p>
+        <div class="hero__cta reveal" data-d="2">
+          <a class="btn btn--primary btn--lg" href="#book">Book a Call <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="#services">See what we build</a>
+        </div>
+        <div class="hero__trust reveal" data-d="3">
+          <span class="trust-item"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Done-for-you GHL builds</span>
+          <span class="trust-item"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Built to convert, not just configured</span>
+          <span class="trust-item"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>A2P, AI, funnels, automation — handled</span>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal" data-d="2">
+        <div class="hero__chip hero__chip--tl">
+          <span class="n">$1.54M</span>
+          <span class="l">Pipeline tracked</span>
+        </div>
+        <div class="frame frame--light">
+          <div class="frame__bar">
+            <span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__dot"></span>
+            <span class="frame__url"><svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>app.gohighlevel.com / dashboard</span>
+          </div>
+          <img class="frame__img" src="assets/img/dash-revenue.png" alt="GoHighLevel revenue and pipeline dashboard showing $1.54M total pipeline and 10.32K tracked opportunities" loading="eager" />
+        </div>
+        <div class="hero__chip hero__chip--br">
+          <span class="n">12,611</span>
+          <span class="l">Leads managed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEM STRIP ============ -->
+<section class="problem section section--tight">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The leak</span>
+      <h2 class="h2">Leads come in. Then what?</h2>
+      <p class="lede">If the answer is "they sit in an inbox," you're paying for ads and losing the return. The gap is never the leads. It's everything that should happen the second one arrives.</p>
+    </div>
+    <div class="problem__grid reveal" data-d="1">
+      <div class="pain">
+        <svg class="pain__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <p>A lead fills your form at <b>11pm</b> and hears nothing till morning. By then they've booked your competitor.</p>
+      </div>
+      <div class="pain">
+        <svg class="pain__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/><line x1="16" y1="4" x2="22" y2="10"/><line x1="22" y1="4" x2="16" y2="10"/></svg>
+        <p>Calls come in while you're on a job. <b>Voicemail. No callback. Gone.</b></p>
+      </div>
+      <div class="pain">
+        <svg class="pain__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="9" y1="10" x2="9" y2="10.01"/><line x1="15" y1="10" x2="15" y2="10.01"/></svg>
+        <p>Half your pipeline went <b>quiet</b> and no one followed up.</p>
+      </div>
+      <div class="pain">
+        <svg class="pain__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H7l-3 3z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="7" y1="6.5" x2="17" y2="14.5" stroke-width="1.6"/></svg>
+        <p>Your texts aren't even <b>delivering</b> because the account was never compliant.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we build</span>
+      <h2 class="h2">Ten builds. One engine.</h2>
+      <p class="lede">Every piece below connects into a single system — from the first ad click to a booked, tracked, closed deal. Take the whole engine or the parts you're missing.</p>
+    </div>
+
+    <!-- Category A -->
+    <div class="cat reveal">
+      <div class="cat__head">
+        <span class="cat__tag">A</span>
+        <span class="cat__name">Setup &amp; Infrastructure</span>
+        <span class="cat__meta">The foundation everything runs on</span>
+      </div>
+      <div class="cards cards--3">
+        <article class="svc">
+          <div class="svc__num">01</div>
+          <h3 class="svc__name">GHL Account Setup &amp; Infrastructure</h3>
+          <p class="svc__desc">The foundation. Everything else depends on this being right — phone numbers, domain, SMS compliance, and every integration wired up from day one.</p>
+          <ul class="svc__inc"><li>Sub-account setup</li><li>Domain &amp; branding</li><li>LC Phone / Twilio</li><li>A2P 10DLC</li><li>Stripe &amp; Zapier</li><li>Integrations</li></ul>
+        </article>
+        <article class="svc">
+          <div class="svc__num">02</div>
+          <h3 class="svc__name">Appointments &amp; Booking System</h3>
+          <p class="svc__desc">Leads from your ads book themselves. No phone tag. Reminders go out automatically, so fewer people forget to show.</p>
+          <ul class="svc__inc"><li>Calendar setup</li><li>Booking page &amp; link</li><li>SMS + email reminders</li><li>No-show follow-up</li><li>Round-robin for teams</li></ul>
+        </article>
+        <article class="svc">
+          <div class="svc__num">03</div>
+          <h3 class="svc__name">Funnel &amp; Website Setup</h3>
+          <p class="svc__desc">The pages leads land on from your ads. One goal, no clutter, wired straight into the CRM and automations.</p>
+          <ul class="svc__inc"><li>Ad landing pages</li><li>Opt-in funnels</li><li>Thank-you pages</li><li>Chat widget</li><li>Lead capture forms</li><li>CRM connection</li></ul>
+        </article>
+      </div>
+    </div>
+
+    <!-- Category B -->
+    <div class="cat reveal">
+      <div class="cat__head">
+        <span class="cat__tag">B</span>
+        <span class="cat__name">Lead Nurturing &amp; Growth</span>
+        <span class="cat__meta">Nothing slips through</span>
+      </div>
+      <div class="cards cards--2">
+        <article class="svc">
+          <div class="svc__num">04</div>
+          <h3 class="svc__name">Lead Nurturing (CRM &amp; Pipeline)</h3>
+          <p class="svc__desc">Every lead sorted by exactly where they are in your sales process, with the right follow-up firing at each stage. Nothing slips.</p>
+          <ul class="svc__inc"><li>Pipeline &amp; stage setup</li><li>Opportunity tracking</li><li>Stage-based triggers</li><li>Tagging &amp; segmentation</li><li>Deal value tracking</li></ul>
+        </article>
+        <article class="svc">
+          <div class="svc__num">05</div>
+          <h3 class="svc__name">Remarketing &amp; Follow-Up Automation</h3>
+          <p class="svc__desc">The leads who ghosted aren't dead — they're just not contacted. Sequences bring them back, and review requests go out after every job.</p>
+          <ul class="svc__inc"><li>SMS drip sequences</li><li>Email nurture</li><li>Cold-lead reactivation</li><li>Google review requests</li><li>Stage-triggered workflows</li></ul>
+        </article>
+      </div>
+    </div>
+
+    <!-- Category C -->
+    <div class="cat reveal">
+      <div class="cat__head">
+        <span class="cat__tag">C</span>
+        <span class="cat__name">AI Agents</span>
+        <span class="cat__meta">Working your leads 24/7</span>
+      </div>
+      <div class="cards cards--3">
+        <article class="svc">
+          <div class="svc__num">06</div>
+          <h3 class="svc__name">AI Voice Agent</h3>
+          <p class="svc__desc">Answers your calls 24/7, qualifies the lead, books the appointment, and passes hot ones to a human. You stop missing calls, full stop.</p>
+          <ul class="svc__inc"><li>Inbound call handling</li><li>Lead qualification</li><li>Auto-booking</li><li>Human handoff</li><li>CRM auto-update</li></ul>
+        </article>
+        <article class="svc">
+          <div class="svc__num">07</div>
+          <h3 class="svc__name">Conversation AI (Chat &amp; DMs)</h3>
+          <p class="svc__desc">Handles SMS, Instagram DMs, Facebook Messenger, WhatsApp, and live chat at any hour. Qualifies, answers, and books without you touching it.</p>
+          <ul class="svc__inc"><li>SMS</li><li>IG &amp; FB DMs</li><li>WhatsApp</li><li>Live chat bot</li><li>24/7 coverage</li><li>CRM auto-update</li></ul>
+        </article>
+        <article class="svc">
+          <div class="svc__num">08</div>
+          <h3 class="svc__name">Knowledge Base &amp; Website Chat Widget</h3>
+          <p class="svc__desc">The AI actually knows your business — your services, pricing, and the questions people always ask — and answers them on your site around the clock.</p>
+          <ul class="svc__inc"><li>GHL knowledge base</li><li>Web-crawler training</li><li>Chat widget</li><li>FAQ &amp; objection scripting</li><li>Multi-channel deploy</li></ul>
+        </article>
+      </div>
+    </div>
+
+    <!-- Category D -->
+    <div class="cat reveal">
+      <div class="cat__head">
+        <span class="cat__tag">D</span>
+        <span class="cat__name">Advanced / Agency</span>
+        <span class="cat__meta">Scale it or sell it</span>
+      </div>
+      <div class="cards cards--2">
+        <article class="svc">
+          <div class="svc__num">09</div>
+          <h3 class="svc__name">Automation &amp; 3rd-Party Integrations</h3>
+          <p class="svc__desc">The wiring that connects everything. Lead in, CRM updates, AI replies, appointment booked, reminders sent, no-show triggers a re-engagement — all without anyone clicking a thing.</p>
+          <ul class="svc__inc"><li>Full workflow builds</li><li>Zapier / Make.com</li><li>Webhooks</li><li>Stripe &amp; Google Sheets</li><li>End-to-end automation</li></ul>
+        </article>
+        <article class="svc">
+          <div class="svc__num">10</div>
+          <h3 class="svc__name">Whitelabel / SaaS Mode</h3>
+          <p class="svc__desc">Sell GoHighLevel as your own product. Your brand, your domain, your pricing — with billing and client onboarding running themselves.</p>
+          <ul class="svc__inc"><li>White-label brand &amp; domain</li><li>SaaS pricing tiers</li><li>Stripe billing</li><li>Automated onboarding</li><li>Sub-account provisioning</li></ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:48px;display:flex;justify-content:center;">
+      <a class="btn btn--primary btn--lg" href="#book">Book a Call <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we build it</span>
+      <h2 class="h2">No template dump.</h2>
+      <p class="lede">We map the system before we touch a single workflow — first touch to booked to closed, designed as logic before anything gets switched on.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal" data-d="0">
+        <div class="step__top"><span class="step__num">01</span><span class="step__line"></span></div>
+        <h3 class="step__name">Audit</h3>
+        <p class="step__body">We look at where your leads come from and everywhere they currently fall off. If you've already got GHL, we find what's broken.</p>
+      </div>
+      <div class="step reveal" data-d="1">
+        <div class="step__top"><span class="step__num">02</span><span class="step__line"></span></div>
+        <h3 class="step__name">Architect</h3>
+        <p class="step__body">We map the full journey — first touch to booked to closed — and design the logic before building anything.</p>
+      </div>
+      <div class="step reveal" data-d="2">
+        <div class="step__top"><span class="step__num">03</span><span class="step__line"></span></div>
+        <h3 class="step__name">Build</h3>
+        <p class="step__body">Every funnel, automation, and AI agent built to that plan. Tested against real lead flow, not just switched on.</p>
+      </div>
+      <div class="step reveal" data-d="3">
+        <div class="step__top"><span class="step__num">04</span><span class="step__line"></span></div>
+        <h3 class="step__name">Handoff</h3>
+        <p class="step__body">You get the working system plus documentation, so your team can run it without guessing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section class="why section" id="why">
+  <div class="wrap">
+    <div class="why__layout">
+      <div class="reveal">
+        <span class="eyebrow">Why us</span>
+        <h2 class="h2 why__statement" style="margin-top:18px;">Most people configure GoHighLevel. We <span class="lime-ink">engineer the system.</span></h2>
+        <p class="why__body">There's a difference between someone who knows which button to press and someone who knows what should happen when a lead arrives at 2am. We come from a data, tracking, and analytics background, so the systems we build aren't just "set up" — they're built to be measured, fixed, and scaled. You can see what's working and what's leaking, and so can we.</p>
+      </div>
+      <div class="why__points reveal" data-d="1">
+        <div class="wpoint">
+          <div class="wpoint__h"><span class="dot"></span>Systems thinking, not feature lists</div>
+          <p>We build the logic of the whole lead journey, not a pile of disconnected automations.</p>
+        </div>
+        <div class="wpoint">
+          <div class="wpoint__h"><span class="dot"></span>Compliance handled</div>
+          <p>A2P 10DLC done correctly so your texts actually land instead of getting filtered.</p>
+        </div>
+        <div class="wpoint">
+          <div class="wpoint__h"><span class="dot"></span>Built to measure</div>
+          <p>Because we live in tracking and reporting, every build is set up so you can see the numbers, not guess at them.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESULTS / PROOF ============ -->
+<section class="section" id="results" style="background:var(--bg-deep);border-block:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Real builds, real outcomes</span>
+      <h2 class="h2">Systems that move numbers.</h2>
+      <p class="lede">Every metric below is pulled from a live client build we engineered in GoHighLevel — captured straight from the dashboard, with contact details blurred for privacy.</p>
+    </div>
+
+    <div class="stats reveal" data-d="1">
+      <div class="stat">
+        <div class="stat__n"><span class="pre">$</span><span data-count="1.54" data-dec="2" data-suffix="M">0.00M</span></div>
+        <div class="stat__l">Total pipeline value <b>tracked</b></div>
+      </div>
+      <div class="stat">
+        <div class="stat__n"><span data-count="12611" data-dec="0">0</span></div>
+        <div class="stat__l">Contacts captured &amp; <b>auto-segmented</b></div>
+      </div>
+      <div class="stat">
+        <div class="stat__n"><span data-count="1721" data-dec="0">0</span></div>
+        <div class="stat__l">Active opportunities in <b>one pipeline</b></div>
+      </div>
+      <div class="stat">
+        <div class="stat__n"><span data-count="10.32" data-dec="2" data-suffix="K">0K</span></div>
+        <div class="stat__l">Opportunities <b>tracked to the deal</b></div>
+      </div>
+    </div>
+
+    <div class="proof-cards" style="margin-top:24px;">
+      <article class="proof reveal">
+        <div class="proof__shot">
+          <span class="proof__badge"><span class="pulse"></span>Live client build</span>
+          <div class="frame">
+            <div class="frame__bar"><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__url">CRM · Contacts</span></div>
+            <div class="proof__media"><img src="assets/img/dash-contacts.png" alt="GoHighLevel contacts database showing 12,611 contacts with automated tags" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="proof__body">
+          <span class="proof__tag">Lead Management &amp; CRM</span>
+          <h3 class="proof__metric"><span class="hl">12,611 contacts</span> captured, tagged &amp; segmented automatically</h3>
+          <p class="proof__line">Every lead sorted by region, intent, and campaign timeline — so the right follow-up fires for the right person, on its own.</p>
+        </div>
+      </article>
+
+      <article class="proof reveal" data-d="1">
+        <div class="proof__shot">
+          <span class="proof__badge"><span class="pulse"></span>Live client build</span>
+          <div class="frame">
+            <div class="frame__bar"><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__url">CRM · Pipeline</span></div>
+            <div class="proof__media"><img src="assets/img/dash-pipeline.png" alt="GoHighLevel sales pipeline kanban with 1,721 opportunities across custom stages" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="proof__body">
+          <span class="proof__tag">Sales Pipeline</span>
+          <h3 class="proof__metric"><span class="hl">1,721 active opportunities</span> across a custom stage architecture</h3>
+          <p class="proof__line">From welcome SMS to weak leads, follow-up cycles, booked, and closed — every prospect in a column, every bottleneck visible.</p>
+        </div>
+      </article>
+
+      <article class="proof reveal">
+        <div class="proof__shot">
+          <span class="proof__badge"><span class="pulse"></span>Live client build</span>
+          <div class="frame">
+            <div class="frame__bar"><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__url">Reporting · Dashboard</span></div>
+            <div class="proof__media"><img src="assets/img/dash-revenue.png" alt="GoHighLevel revenue dashboard showing $1.54M pipeline and $117.83K won revenue" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="proof__body">
+          <span class="proof__tag">Revenue Tracking</span>
+          <h3 class="proof__metric"><span class="hl">$1.54M in pipeline</span>, $117.83K won — all attributed in one view</h3>
+          <p class="proof__line">Opportunity status, value by stage, and conversion tracked to the decimal. You see what's working and what's leaking — not a guess.</p>
+        </div>
+      </article>
+
+      <article class="proof reveal" data-d="1">
+        <div class="proof__shot">
+          <span class="proof__badge"><span class="pulse"></span>Live client build</span>
+          <div class="frame">
+            <div class="frame__bar"><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__url">Automation · Workflow</span></div>
+            <div class="proof__media"><img src="assets/img/wf-1.png" alt="GoHighLevel automation workflow builder showing trigger, tag, and email sequence" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="proof__body">
+          <span class="proof__tag">Marketing Automation</span>
+          <h3 class="proof__metric"><span class="hl">A nurture engine</span> that splits high vs low intent automatically</h3>
+          <p class="proof__line">Form fills in, gets tagged, lands in the pipeline, tests for interest, fast-tracks the hot ones, and alerts a human to close the loop.</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="proof-note reveal">Build examples from live client accounts. Contact data blurred for privacy. Your numbers depend on your traffic and offer.</p>
+  </div>
+</section>
+
+<!-- ============ WHO IT'S FOR ============ -->
+<section class="section audience" id="audience">
+  <div class="wrap">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow eyebrow--center">Who it's for</span>
+      <h2 class="h2">Built for businesses that live on leads.</h2>
+      <p class="lede">If you run ads and your growth depends on following up fast and booking consistently, this is for you.</p>
+    </div>
+  </div>
+  <div class="marquee reveal" data-d="1" aria-hidden="true">
+    <div class="marquee__row">
+      <span class="chip">Home services</span><span class="chip chip--fill">Real estate</span><span class="chip">Mortgage brokers</span><span class="chip">Dentists</span><span class="chip">Med spas</span><span class="chip chip--fill">Law firms</span><span class="chip">Coaches</span><span class="chip">Agencies</span><span class="chip">Consultants</span>
+      <span class="chip">Home services</span><span class="chip chip--fill">Real estate</span><span class="chip">Mortgage brokers</span><span class="chip">Dentists</span><span class="chip">Med spas</span><span class="chip chip--fill">Law firms</span><span class="chip">Coaches</span><span class="chip">Agencies</span><span class="chip">Consultants</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq" style="background:var(--bg-deep);border-block:1px solid var(--line);">
+  <div class="wrap">
+    <div class="faq__layout">
+      <div class="reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="h2" style="margin-top:18px;">Questions people ask before they book.</h2>
+        <p class="lede" style="margin-top:18px;">Straight answers. The rest we'll cover on the call.</p>
+        <a class="btn btn--ghost" href="#book" style="margin-top:26px;">Book a Call <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <div class="faq__list reveal" data-d="1">
+        <div class="fitem">
+          <button class="fitem__q"><span>Do you work with my existing GoHighLevel account, or do I need a new one?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>Either. If you already have GHL, we audit what's there and fix or rebuild it. If you don't, we set the whole thing up from scratch.</p></div>
+        </div>
+        <div class="fitem">
+          <button class="fitem__q"><span>What is A2P 10DLC and do I actually need it?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>It's the US carrier registration every business needs before sending marketing texts. Skip it and your messages get filtered or blocked. We handle the full filing so your SMS actually delivers.</p></div>
+        </div>
+        <div class="fitem">
+          <button class="fitem__q"><span>How long does a build take?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>It depends on scope. A focused setup can be live in days; a full system with AI agents, funnels, and automations takes longer. We give you a timeline after the audit, not a vague "it depends."</p></div>
+        </div>
+        <div class="fitem">
+          <button class="fitem__q"><span>Do you only set it up, or do you manage it after?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>Both are options. Some clients want a clean build and a handoff with documentation. Others want us to keep managing and optimizing. We'll sort out which fits on the call.</p></div>
+        </div>
+        <div class="fitem">
+          <button class="fitem__q"><span>Can you set up white-label / SaaS mode so I can resell GHL?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>Yes. Your brand, your domain, your pricing tiers, automated billing, and client onboarding — the full setup so you can sell access as your own product.</p></div>
+        </div>
+        <div class="fitem">
+          <button class="fitem__q"><span>What do the AI agents actually do?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>The Voice AI answers calls, qualifies leads, and books appointments. The Conversation AI does the same across SMS, Instagram, Facebook, WhatsApp, and live chat. Both run 24/7 and hand hot leads to a human when it matters.</p></div>
+        </div>
+        <div class="fitem">
+          <button class="fitem__q"><span>Do you build the funnels and pages too, or just the backend?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>Both. Landing pages, opt-in funnels, forms, and the automations behind them — all connected to the CRM.</p></div>
+        </div>
+        <div class="fitem">
+          <button class="fitem__q"><span>How much does it cost?</span><span class="fitem__ico"></span></button>
+          <div class="fitem__a"><p>It's scoped to what you need. Book a call and we'll give you a clear price for your situation rather than a number that doesn't fit.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA + CALENDLY ============ -->
+<section class="final section" id="book">
+  <div class="final__bg"></div>
+  <div class="wrap">
+    <div class="final__layout">
+      <div class="reveal">
+        <span class="eyebrow">Book a GHL call</span>
+        <h2 class="final__h">Stop losing leads you already paid for.</h2>
+        <p class="final__p">Book a call. We'll look at your setup, show you where the leaks are, and tell you exactly what we'd build. No pitch, just a plan.</p>
+        <div class="final__cta">
+          <a class="btn btn--ink btn--lg" href="#book">Grab a time <span class="arr" aria-hidden="true">→</span></a>
+          <span class="final__assure">30 minutes · No obligation</span>
+        </div>
+      </div>
+      <div class="reveal" data-d="1">
+        <div class="booking">
+          <div class="booking__inner">
+            <!-- Calendly inline widget — replace data-url with your Calendly link -->
+            <div class="calendly-inline-widget" data-url="[YOUR-CALENDLY-URL]" style="min-width:320px;height:580px;"></div>
+            <!-- Placeholder shown until a real Calendly URL is wired in -->
+            <div class="booking__placeholder" id="bookingPlaceholder">
+              <svg class="cal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2.5" x2="8" y2="6.5"/><line x1="16" y1="2.5" x2="16" y2="6.5"/><path d="M8.5 14l2.2 2.2L15.5 12"/></svg>
+              <h4>Your Calendly embeds here</h4>
+              <p>Drop your scheduling link into the build and the live calendar replaces this panel.</p>
+              <code>data-url="[YOUR-CALENDLY-URL]"</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<template id="__bundler_thumbnail" data-bg-color="#08090a">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#08090a"/>
+    <rect x="470" y="300" width="260" height="150" rx="20" fill="#c6ff00"/>
+    <text x="600" y="408" font-family="'Space Grotesk', sans-serif" font-size="120" font-weight="700" fill="#0a0c00" text-anchor="middle" letter-spacing="-4">M</text>
+    <text x="600" y="540" font-family="'Space Grotesk', sans-serif" font-size="44" font-weight="700" fill="#f4f5f6" text-anchor="middle" letter-spacing="-1">MaxConvert<tspan fill="#c6ff00">.</tspan></text>
+  </svg>
+</template>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Max Convert Media">
+          <span class="brand__mark">M</span>
+          <span class="brand__name">MaxConvert<b>.</b></span>
+        </a>
+        <p class="footer__blurb">GoHighLevel systems that turn leads into booked revenue.</p>
+      </div>
+      <div class="footer__col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Setup &amp; Infrastructure</a></li>
+          <li><a href="#services">Lead Nurturing</a></li>
+          <li><a href="#services">AI Agents</a></li>
+          <li><a href="#services">Automation &amp; SaaS</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="https://maxconvertmedia.com/contact/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Max Convert Media. All rights reserved.</p>
+      <div class="footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Calendly assets (loads when a real URL is present) -->
+<link rel="stylesheet" href="https://assets.calendly.com/assets/external/widget.css" />
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+  // Hide the placeholder only when a real Calendly URL has been wired in.
+  (function () {
+    var w = document.querySelector(".calendly-inline-widget");
+    var ph = document.getElementById("bookingPlaceholder");
+    if (w && ph && w.getAttribute("data-url").indexOf("YOUR-CALENDLY-URL") === -1) {
+      ph.style.display = "none";
+    }
+  })();
+</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
